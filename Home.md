@@ -3,7 +3,6 @@
 <img src="https://github.com/sensebox/OER/raw/master/senseBox_edu/images/sensebox_logo_neu.png" width="200">
 <br>
 <h1>Brotbox</h1>
-<hr>
 <br>
 <table border="0">
       <tr>
@@ -37,13 +36,11 @@
 </table>
 <br>
 <h2>Ziel</h2>
-<hr>
 <p>Die Brotbox soll einfache Wetterdaten sammeln und diese über die openSenseMap für alle bereitstellen.</p>
 <p>Zusätzlich wurde sie mit einem sehr einfachen Multichannel Gas Sensor ausgestattet.
 <br>
 <br>
 <h2>Materialien</h2>
-<hr>
 <h4>Aus der senseBox:edu</h4>
 <br>
 <ul>
@@ -77,7 +74,6 @@
 </ul>
 <br>
 <h2>Setup Beschreibung</h2>
-<hr>
 <br>
 <h3>Hardwarekonfiguration</h3>
 <br>
@@ -333,17 +329,16 @@ void waitForServerResponse()
 ```
 
 <h2>OpenSenseMap Registrierung</h2>
-<hr>
 <br>
 <p>Die Sensebox wurde mit dem Namen Brotbox registriert, ihre Gruppenkennzeichnung ist DigiCarto16-2. Die Sensoren wurden manuell eingerichtet </p>
 <br>
 <ul>
-<li>VEML6070	UV-Intensität in µW/cm²</li>
+<li>VEML6070	UV-Intensität in μW/cm²</li>
 <li>HDC1000	Luftfeuchtigkeit in %</li>
 <li>HDC1000	Temperatur	in °C</li>
 <li>Multi Gas Sensor NH3 in ppm</li>
 <li>Multi Gas Sensor CO in ppm</li>
-<li>Multi Gas Sensor NO2 in µg/m³</li>
+<li>Multi Gas Sensor NO2 in μg/m³</li>
 <li>Multi Gas Sensor H2 in ppm</li>
 <li>Multi Gas Sensor C2H5OH in ppm</li>
 </ul>
@@ -351,7 +346,6 @@ void waitForServerResponse()
 Die Station findet man unter diesem Link: 
 <br>
 <h2>Stationsaufbau</h2>
-<hr>
 <br>
 <p>Die Station wurde auf einem Balkon zur Ostseite in der Von Esmarchstraße 10 aufgestellt. Dort steht sie relativ geschützt vom Wetter, aber auch von direkter Sonneneinstrahlung.</p>
 <br>
@@ -359,7 +353,6 @@ Die Station findet man unter diesem Link:
 <br>
 <br>
 <h2>Kontakt</h2>
-<hr>
 <br>
 <a href="mailto:Jan_PatrickBollow@hotmail.com">Jan-Patrick Bollow</a>
 Münster, Juni 2016
